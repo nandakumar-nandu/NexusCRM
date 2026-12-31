@@ -24,7 +24,7 @@ NexusCRM is a next-generation, high-performance Customer Relationship Management
 
 Experience the live deployment of NexusCRM:
 
-🔗 **[https://www.nexuscrm.nanduverse.com](https://www.nexuscrm.nanduverse.com)**
+🔗 **[https://nexuscrm.nanduverse.com](https://nexuscrm.nanduverse.com)**
 
 > [!TIP]
 > Click **"Explore Demo Sandbox (No Config Needed)"** on the sign-in page to instantly test all CRM features, Kanban drag-and-drop, custom report builders, and developer API management without creating an account!
